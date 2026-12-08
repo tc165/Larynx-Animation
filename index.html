@@ -1,8 +1,32 @@
-<!-- Import the component -->
+<!DOCTYPE html>
+
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
 
-<!-- Use it like any other HTML element -->
-<model-viewer alt="Larynx" src="https://tc165.github.io/Test-Larynx-Animation/upload5glb.glb" shadow-intensity="1" autoplay autoplay  camera-controls ouch-action="pan-y"></model-viewer>
+<!--Good on you for actually looking at the code I wrote!-->
+
+<model-viewer alt="Larynx" src="Canidate2.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" shadow-intensity="1" autoplay camera-orbit="71.63deg 80.28deg 1.758m" field-of-view="30deg">
+    <button class="Hotspot" slot="hotspot-7" data-surface="7 0 695 220 502 -3.381 -0.064 4.444" data-visibility-attribute="visible" id="PCA">
+        <div class="HotspotAnnotation">Posterior Cricoarytenoid</div>
+
+	
+	<div class="controls glass" id="selector">
+                    <button data-color="#ff0000">Toggle Annotations</button>
+
+                  </div>
+	<script>
+		const toggleBtn = document.getElementById('selector');
+		const targetBtn = document.getElementById('PCA');
+
+		document.getElementById('selector').addEventListener('click', () => {
+			document.getElementById('PCA').hidden = !document.getElementById('PCA').hidden;
+			document.getElementById('PCA').hidden = !document.getElementById('LCA').hidden;
+		});
+	</script>
+</model-viewer>
+
+
+
+
 <style>
    body {
   
