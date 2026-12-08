@@ -2,24 +2,25 @@
 
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
 
-<!--Good on you for actually looking at the code I wrote! Ignore how terrible it is!-->
 
-<model-viewer alt="Larynx" src="Canidate2.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" shadow-intensity="1" autoplay camera-orbit="71.63deg 80.28deg 1.758m" field-of-view="30deg">
-    <button class="Hotspot" slot="hotspot-7" data-surface="7 0 695 220 502 -3.381 -0.064 4.444" data-visibility-attribute="visible" id="PCA">
+<model-viewer alt="Larynx" src="canidate2.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" autoplay  camera-orbit="71.63deg 80.28deg 1.758m" field-of-view="30deg">
+    <button class="Hotspot" slot="hotspot-2" data-surface="7 0 695 220 502 -3.381 -0.064 4.444" data-visibility-attribute="visible" id="PCA">
         <div class="HotspotAnnotation">Posterior Cricoarytenoid</div>
-					<div class="controls glass" id="selector">
-                    <button data-color="#ff0000">Toggle Annotations</button>
-		</div>
+    </button>
+	<div class="controls glass" id="selector">
+        <button data-color="#ff0000">Annotations</button>
+    </div>
+	
 	<script>
 		document.getElementById('selector').addEventListener('click', () => {
 			document.getElementById('PCA').hidden = !document.getElementById('PCA').hidden;
-			//document.getElementById('PCA').hidden = !document.getElementById('LCA').hidden;
 		});
 	</script>
 </model-viewer>
 
 <style>
    body {
+  
   background-color: #161717;
    }
   model-viewer {
